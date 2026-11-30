@@ -3,6 +3,7 @@ layout: post
 title: "图片延迟加载（lazyload）的实现原理"
 date: 2015-03-06 18:17:00 +0800
 categories: frontend javascript
+description: "拆解网页图片延迟加载（Lazyload）的核心原理：利用自定义属性暂存图片地址并监听视口滚动按需赋值 src，同时给出原生 JS 与 jQuery 两种实现示例。"
 ---
 
 此前在浏览一些网站的时候，发现他们网站的图片都是你“鼠标”滚到哪，图片才会加载显示。当时觉得好神奇，怎么会这么“跟手”呢。

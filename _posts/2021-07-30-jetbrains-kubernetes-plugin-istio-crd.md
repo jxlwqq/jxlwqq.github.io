@@ -3,6 +3,7 @@ layout: post
 title: "JetBrains Kubernets 插件识别 Istio CRD 对象"
 date: 2021-07-30 14:46:00 +0800
 categories: kubernetes istio jetbrains
+description: "介绍如何向 JetBrains 官方 Kubernetes 插件导入 Istio CRD 定义文件，让 Gateway、VirtualService 等自定义资源的 YAML 获得自动补全与语法校验。"
 ---
 
 JetBrains 系列 IDE 有一个非常好用的 Kubernetes 的官方插件：[JetBrains Kubernetes Plugin](https://plugins.jetbrains.com/plugin/10485-kubernetes) 。该插件支持资源对象关键字的自动补全和语法检查，这对于编写或者修改 YAML 文件非常方便。但是此前版本不支持 自定义的 CRD 对象，这对于该插件的易用性来说，略有一些遗憾。

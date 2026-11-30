@@ -3,6 +3,7 @@ layout: post
 title: "如何构建一套业界领先的云原生 CI 流水线"
 date: 2023-02-07 22:49:28 +0800
 categories: cicd kubernetes argo-workflows architecture
+description: "拆解企业级云原生 CI 流水线分层架构：以 Argo Workflows 两层 CRD、混合 OS 集群与 macOS 节点池统一多端构建，并以 Local PV 与负载感知排队解高并发缓存瓶颈。"
 ---
 
 * TOC

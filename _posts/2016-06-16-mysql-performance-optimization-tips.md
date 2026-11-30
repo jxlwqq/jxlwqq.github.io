@@ -3,6 +3,7 @@ layout: post
 title: "MySQL性能优化经验"
 date: 2016-06-16 10:11:00 +0800
 categories: mysql performance
+description: "汇总 MySQL 性能优化清单，从核心设计原则、字段类型选型、索引规范、SQL 编写禁忌到团队开发约定五个维度给出可落地的检查项。"
 ---
 
 ##

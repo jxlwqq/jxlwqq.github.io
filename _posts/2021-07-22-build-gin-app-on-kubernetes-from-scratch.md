@@ -3,6 +3,7 @@ layout: post
 title: "从零开始写一个运行在 Kubernetes 集群上的 Gin 应用"
 date: 2021-07-22 17:03:19 +0800
 categories: go gin kubernetes
+description: "以 Go Gin 应用为例，演示多阶段 Docker 镜像构建，并在本地 Docker Desktop Kubernetes 集群中通过 Deployment、Service 与 Ingress-nginx 完成部署访问。"
 ---
 
 ## 实验前提

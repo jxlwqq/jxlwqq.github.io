@@ -3,6 +3,7 @@ layout: post
 title: "给你的网站免费配置上 HTTPS 证书"
 date: 2017-09-07 22:32:00 +0800
 categories: https nginx ssl
+description: "在 CentOS 环境下使用 acme.sh 替代 Certbot 申请 Let's Encrypt 免费 SSL 证书，覆盖 HTTP/DNS 域名验证、Nginx HTTPS 配置与定时自动续期。"
 ---
 
 现在越来越多的网站或服务增加了 HTTPS 证书，苹果 AppStore、微信小程序等也已强制要求开发者需提供 HTTPS 的后端接口。在阿里云 / 腾讯云上有一年期的免费赛门铁克 SSL 证书可供尝鲜，但续用则需要付费。

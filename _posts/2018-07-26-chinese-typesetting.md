@@ -3,6 +3,7 @@ layout: post
 title: "chinese-typesetting：更好的中文文案排版"
 date: 2018-07-26 16:25:00 +0800
 categories: php open-source typography
+description: "开源中文排版纠错 PHP 包 chinese-typesetting 简介，支持中英数字自动加空格、有限全角转半角、清理多余 HTML 样式与空标签及去除段首缩进。"
 ---
 
 > 欢迎指正。GitHub 地址：<https://github.com/jxlwqq/chinese-typesetting>

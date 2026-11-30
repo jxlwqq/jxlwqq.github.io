@@ -3,6 +3,7 @@ layout: post
 title: "第三代微服务架构：基于 Go 的博客微服务实战案例，支持分布式事务"
 date: 2022-01-07 09:41:00 +0800
 categories: go microservice kubernetes istio grpc
+description: "基于 Go、gRPC、GORM、DTM 与 Istio 的博客微服务实战项目，集成 Jaeger、Prometheus、Grafana 与 Kiali，支持分布式事务与本地 Kubernetes 一键部署。"
 ---
 
 这是一个可一键部署在 Kubernetes-Istio 集群中的，基于 Golang 的博客微服务 Demo，支持分布式事务。

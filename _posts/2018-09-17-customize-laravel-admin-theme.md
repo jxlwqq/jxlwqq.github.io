@@ -3,6 +3,7 @@ layout: post
 title: "简单两步，给 Laravel-admin 焕新颜"
 date: 2018-09-17 09:38:12 +0800
 categories: laravel php
+description: "介绍基于 Laravel-admin 1.6.1 样式复写机制开发的 material-ui 扩展，通过安装依赖与修改配置两步即可将后台切换为 Material Design 风格。"
 ---
 
 > 随着 1.6.1 版本的发布， Laravel-admin 支持了样式复写的功能。我们新增了一个 Laravel-admin 扩展：[laravel-admin-extensions/material-ui](https://github.com/laravel-admin-extensions/material-ui)，用来快速更换 Laravel-admin 后台的样式 UI。

@@ -3,6 +3,7 @@ layout: post
 title: "在macOS Sierra 10.12搭建PHP开发环境"
 date: 2016-10-26 17:56:00 +0800
 categories: macos php
+description: "记录在 macOS Sierra 10.12 上搭建 MNMP（Nginx + MySQL + PHP-FPM）本地开发环境的完整流程，包含 iTerm2、Xcode 工具链、Nginx 配置与关闭 SIP 安装扩展。"
 ---
 
 macOS Sierra 11.12 已经帮我们预装了 Ruby、PHP(5.6)、Perl、Python 等常用的脚本语言，以及 Apache HTTP 服务器。由于 nginx 既能作为 HTTP 服务器也能作为反向代理服务器，且配置简单，这里我们用 nginx 代替 Apache 作为我们默认的 HTTP 服务器。喜欢用 Apache 的同学可以移步：[The Perfect Web Development Environment for Your New Mac](https://mallinson.ca/osx-web-development/)

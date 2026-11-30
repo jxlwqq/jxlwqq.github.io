@@ -3,6 +3,7 @@ layout: post
 title: "在 macOS Catalina 10.15 搭建 PHP 开发环境"
 date: 2019-11-04 23:33:49 +0800
 categories: macos php
+description: "记录在 macOS Catalina 10.15 上搭建 MNMP（macOS + Nginx + MySQL + PHP 7.4）开发环境的完整步骤，含 iTerm2、Xcode 工具链、Homebrew 与扩展安装。"
 ---
 
 2019 年 10 月 8 日，苹果公司正式发布了新一代 [macOS](https://www.apple.com/cn/macos/catalina/)，版本为 Catalina (11.15)。

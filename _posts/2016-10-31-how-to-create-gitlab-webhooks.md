@@ -3,6 +3,7 @@ layout: post
 title: "如何创建一个GitLab Web Hooks?"
 date: 2016-10-31 15:26:00 +0800
 categories: gitlab devops
+description: "对比 Git Hooks 与 GitLab Webhooks 的触发机制，并通过 Flask、Supervisor 和 Nginx 搭建回调接口服务，在 GitLab 中完成自动化 Webhook 配置。"
 ---
 
 ![](/assets/images/how-to-create-gitlab-webhooks/img-01.png)

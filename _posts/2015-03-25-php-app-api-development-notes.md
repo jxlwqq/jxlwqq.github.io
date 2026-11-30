@@ -3,6 +3,7 @@ layout: post
 title: "《PHP开发APP接口》笔记"
 date: 2015-03-25 22:36:00 +0800
 categories: php api
+description: "整理《PHP 开发 APP 接口》课程笔记，对比面向对象接口与通信 API 的概念差异、JSON 与 XML 传输格式优劣，以及 App 常见数据获取、提交与版本升级接口设计。"
 ---
 
 # PHP开发APP接口

@@ -3,6 +3,7 @@ layout: post
 title: "高性能MySQL笔记 第6章 查询性能优化"
 date: 2016-04-26 16:43:00 +0800
 categories: mysql reading-notes
+description: "《高性能 MySQL》第 6 章读书笔记：围绕查询生命周期、减少不必要的数据访问、响应时间与扫描行数评估，以及自定义变量的使用限制整理查询优化要点。"
 ---
 
 **6.1 为什么查询速度会慢**

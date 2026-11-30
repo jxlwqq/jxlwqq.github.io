@@ -3,6 +3,7 @@ layout: post
 title: "Operator 示例：使用 Redis 部署 PHP 留言板应用程序"
 date: 2021-09-13 19:23:00 +0800
 categories: kubernetes operator php redis
+description: "使用 Operator SDK 和 Go 将 Kubernetes 官方 PHP + Redis 留言板示例改造成 Operator，涵盖 CRD 定义、控制器调谐逻辑与 OLM 部署验证。"
 ---
 
 「[Kubernetes 官方示例：使用 Redis 部署 PHP 留言板应用程序](https://kubernetes.io/docs/tutorials/stateless-application/guestbook/)」Operator 化。

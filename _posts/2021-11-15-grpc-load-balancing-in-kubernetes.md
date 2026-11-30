@@ -3,6 +3,7 @@ layout: post
 title: "Kubernetes 中的 gRPC 负载均衡"
 date: 2021-11-15 17:22:00 +0800
 categories: kubernetes grpc
+description: "对比 Kubernetes Service（L4）与 Istio Envoy（L7）在 HTTP/2 场景下的转发行为，并通过实测演示为何 gRPC 负载均衡需要七层代理介入。"
 ---
 
 ### 安装环境依赖

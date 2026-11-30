@@ -3,6 +3,7 @@ layout: post
 title: "全景图（panorama）低成本解决方案"
 date: 2017-07-10 18:28:00 +0800
 categories: frontend panorama
+description: "分享一套低成本 Web 全景图制作方案：使用米家全景相机拍摄、Photoshop 配合 Flexify 2 滤镜补天补地，再通过 KRPano 生成网页端全景浏览文件。"
 ---
 
 #### 软硬件

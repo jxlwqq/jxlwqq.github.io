@@ -3,6 +3,7 @@ layout: post
 title: "安装 log.io 实时监控 php_error 日志"
 date: 2016-12-07 17:08:00 +0800
 categories: php logging devops
+description: "介绍在服务器开启 php_error 日志并搭建 Node.js 实时日志工具 log.io，配合 Supervisor 守护 server 与 harvester 进程，在浏览器实时查看 PHP 报错。"
 ---
 
 # [Log.io](http://logio.org/) 实时监控 php\_error.log 日志

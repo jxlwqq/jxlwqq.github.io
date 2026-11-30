@@ -3,6 +3,7 @@ layout: post
 title: "Kubernetes 部署 Laravel 应用的最佳实践"
 date: 2020-03-25 20:08:00 +0800
 categories: kubernetes laravel php
+description: "在本地 Kubernetes 集群中部署 Laravel 应用及 MySQL、Redis 服务，覆盖多阶段镜像构建、Ingress 配置，并讨论按 Web、Cron、Queue 拆分实现 HPA 扩容的思路。"
 ---
 
 ## 实验前提

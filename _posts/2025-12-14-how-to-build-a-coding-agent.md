@@ -3,6 +3,7 @@ layout: post
 title: "如何构建一个编码 Agent"
 date: 2025-12-14 12:00:00 +0800
 categories: ai coding-agent
+description: "翻译 Geoffrey Huntley 的编码 Agent 实战工作坊，用约 300 行代码展示如何把模型循环与文件读写、终端执行工具组合成可工作的 Coding Agent。"
 ---
 
 > 原文链接：[How to build a coding agent: free workshop](https://ghuntley.com/agent/)

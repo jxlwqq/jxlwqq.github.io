@@ -3,6 +3,7 @@ layout: post
 title: "MySQL优化实例"
 date: 2016-06-16 10:30:00 +0800
 categories: mysql performance
+description: "结合业务中的慢查询实例，演示如何用 EXPLAIN 排查全表扫描、改写 OR/UNION 语句，并剖析低选择性字段建索引、多列索引顺序错误与滥用联合索引三类常见误区。"
 ---
 
 这周就要从泰笛离职了，在公司内部的wiki上，根据公司实际的项目，写了一些mysql的优化方法，供小组里的小伙伴参考下，没想到大家的热情很高，还专门搞了个ppt讲解了一下。

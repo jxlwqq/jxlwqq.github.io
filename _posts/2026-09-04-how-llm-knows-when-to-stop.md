@@ -3,6 +3,7 @@ layout: post
 title:  "LLM 的「刹车」：下一个 Token 预测机如何知道何时停止"
 date:   2026-09-04 12:00:00 +0800
 categories: ai llm nanochat inference eos
+description: "从模型层、协议层与推理运行时三层拆解大模型的停止机制，并结合 nanochat 源码逐行解析词表设计、预训练边界、SFT 掩码与采样终止逻辑。"
 ---
 
 * TOC

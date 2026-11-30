@@ -3,6 +3,7 @@ layout: post
 title: "Serverless Kubernetes 和 Serverless on Kubernetes 的区别"
 date: 2021-10-21 14:59:00 +0800
 categories: kubernetes serverless
+description: "厘清 Serverless Kubernetes（如 Virtual Kubelet 支撑的无节点集群）与 Serverless on Kubernetes（如 Knative）的概念边界、架构差异与组合形态。"
 ---
 
 ### 什么是 Kubernetes？

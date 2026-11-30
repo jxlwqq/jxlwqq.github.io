@@ -3,6 +3,7 @@ layout: post
 title:  "LLM 的「误刹」：复杂任务中模型为何过早宣布完成"
 date:   2026-09-04 18:00:00 +0800
 categories: ai llm agent eos deep-dive
+description: "剖析复杂长周期任务中 LLM 过早宣布完成的五个成因，并从验证前置、上下文地面真相回灌与奖励设计三层给出工程对策。"
 ---
 
 * TOC

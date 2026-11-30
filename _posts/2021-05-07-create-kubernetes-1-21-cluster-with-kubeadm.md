@@ -3,6 +3,7 @@ layout: post
 title: "使用 kubeadm 创建 kubernetes 集群 v1.21"
 date: 2021-05-07 15:31:43 +0800
 categories: kubernetes kubeadm
+description: "使用 VirtualBox 和 Vagrant 启动三台虚拟机，完整记录通过 kubeadm 搭建 Kubernetes v1.21 集群的步骤，包括内核网桥配置、cgroup 驱动与国内镜像源替换。"
 ---
 
 本地开发环境以 macOS 为例。

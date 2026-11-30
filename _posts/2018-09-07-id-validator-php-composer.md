@@ -3,6 +3,7 @@ layout: post
 title: "大陆居民身份证、港澳台居民居住证 Composer 包：验证、获取基本信息以及生成假数据"
 date: 2018-09-07 11:19:31 +0800
 categories: php composer open-source
+description: "开源 PHP Composer 包 id-validator 使用说明，支持大陆身份证与港澳台居民居住证合法性校验、基础信息解析、废弃地址码识别及按条件生成测试数据。"
 ---
 
 > 地址：<https://github.com/jxlwqq/id-validator>

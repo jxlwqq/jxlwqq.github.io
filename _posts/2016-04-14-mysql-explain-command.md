@@ -3,6 +3,7 @@ layout: post
 title: "MySQL的Explain命令"
 date: 2016-04-14 15:20:00 +0800
 categories: mysql sql
+description: "详解 MySQL EXPLAIN 及其 EXTENDED、PARTITIONS 变种的用法与局限，梳理执行计划输出各列含义，帮助定位查询优化器的真实执行路径。"
 ---
 
 Explain命令是查看查询优化器如何决定执行查询的主要办法。

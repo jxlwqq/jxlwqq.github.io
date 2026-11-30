@@ -3,6 +3,7 @@ layout: post
 title: "LLM 服务的缓存命中率：从计算公式、架构差异到 95% vs 99% 的账单杠杆"
 date: 2026-11-26 12:00:00 +0800
 categories: ai llm llm-inference prompt-caching deep-dive
+description: "拆解 LLM Prompt Caching 命中率统计口径与各厂商实现差异，并结合最新主力模型 API 定价，算清 95% 与 99% 命中率在真实账单上的成本杠杆。"
 ---
 
 * TOC

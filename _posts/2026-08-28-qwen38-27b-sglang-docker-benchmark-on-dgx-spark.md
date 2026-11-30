@@ -3,6 +3,7 @@ layout: post
 title: "Qwen3.8-27B SGLang Docker 部署测速报告（GB10 / DGX Spark）"
 date: 2026-08-28 12:00:00 +0800
 categories: ai dgx-spark sglang llm-inference benchmark qwen
+description: "在 NVIDIA DGX Spark（GB10，128GB 统一内存）上用 SGLang Docker 实测 Qwen3.8-27B，对比 NVFP4 与 BF16、EAGLE 推测解码开关下的吞吐、延迟与并发上限。"
 ---
 
 * TOC

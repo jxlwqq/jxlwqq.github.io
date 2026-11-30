@@ -3,6 +3,7 @@ layout: post
 title: "将 MacOS 默认的 PHP 版本升级到 7.*"
 date: 2017-07-14 16:19:00 +0800
 categories: macos php
+description: "承接 macOS PHP 环境搭建，介绍如何通过 Homebrew 将系统默认 PHP 升级并切换至 PHP 7.1，配置 PHP-FPM 启动及安装 phpredis 等扩展。"
 ---
 
 上接：[在macOS Sierra 10.12搭建PHP开发环境](http://www.cnblogs.com/jxlwqq/p/6001323.html)

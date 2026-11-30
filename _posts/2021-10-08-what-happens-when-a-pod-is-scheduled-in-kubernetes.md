@@ -3,6 +3,7 @@ layout: post
 title: "当一个 Pod 被调度时，Kubernetes 内部发生了什么？"
 date: 2021-10-08 14:10:00 +0800
 categories: kubernetes
+description: "梳理 kube-scheduler 将 Pod 调度到节点的完整决策链路，解析预选过滤、优选打分、最优节点选择以及基于 PriorityClass 的抢占驱逐机制。"
 ---
 
 在 Kubernetes 中，调度是指将 Pod 放置到合适的 Node 上，然后对应 Node 上的 Kubelet 才能够运行这些 Pod 。

@@ -3,6 +3,7 @@ layout: post
 title: "macOS安装Solr并索引MySQL"
 date: 2016-11-10 11:01:00 +0800
 categories: macos solr mysql
+description: "演示在 macOS 上安装 JDK 与 Apache Solr 6.1，创建 core 并配置 MySQL 驱动、DataImport 与 schema 字段映射，实现 MySQL 数据索引与中文分词查询。"
 ---
 
 ## 安装 Java 语言的软件开发工具包

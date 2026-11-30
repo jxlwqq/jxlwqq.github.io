@@ -3,6 +3,7 @@ layout: post
 title: "高性能MySQL笔记 第4章 Schema与数据类型优化"
 date: 2016-04-26 16:37:00 +0800
 categories: mysql reading-notes
+description: "《高性能 MySQL》第 4 章读书笔记：总结更小、更简单、避免 NULL 的数据类型选择原则，对比整型、实数、VARCHAR/CHAR、BLOB/TEXT 差异与范式/反范式权衡。"
 ---
 
 **4.1 选择优化的数据类型**

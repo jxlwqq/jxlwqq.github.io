@@ -3,6 +3,7 @@ layout: post
 title: "Windows 64 位系统下 Python 环境的搭建"
 date: 2018-01-17 18:03:00 +0800
 categories: python windows
+description: "记录在 64 位 Windows 7/10 上搭建 Python 2.7 开发环境的完整流程，覆盖环境变量、注册表写入、VCForPython27、pywin32、MySQL-Python 及 Scrapy/Flask 安装。"
 ---
 
 ## Windows 64 位开发环境

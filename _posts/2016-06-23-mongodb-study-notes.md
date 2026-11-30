@@ -3,6 +3,7 @@ layout: post
 title: "mongodb 学习笔记"
 date: 2016-06-23 10:10:00 +0800
 categories: mongodb database
+description: "整理 MongoDB 入门常用命令与学习笔记，涵盖 macOS 安装、数据库与集合管理、文档增删改查、索引创建及聚合管道常用操作符。"
 ---
 
 [evernote\_link](https://www.evernote.com/shard/s13/sh/ce16fe4a-e936-4296-adf4-6fa4f33226ca/17564c04195842f9)

@@ -3,6 +3,7 @@ layout: post
 title: "网页块级元素悬停效果的实现原理"
 date: 2015-03-29 21:57:00 +0800
 categories: frontend javascript css
+description: "解析网页块级元素随滚动吸顶悬停的交互效果，结合电商页面实例与 jQuery 监听滚动位置的代码，说明固定定位切换的实现原理。"
 ---
 
 **1.什么是悬停**

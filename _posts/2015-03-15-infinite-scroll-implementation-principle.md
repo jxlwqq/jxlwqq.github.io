@@ -3,6 +3,7 @@ layout: post
 title: "无穷滚动（Infinite scroll）的实现原理"
 date: 2015-03-15 22:45:00 +0800
 categories: frontend javascript
+description: "对比传统分页与无限滚动的阅读体验，演示如何通过监听滚动位置计算容器与视口高度差，并在触底时结合 Ajax 动态追加列表内容。"
 ---
 
 **![](/assets/images/infinite-scroll-implementation-principle/img-01.gif)**

@@ -3,6 +3,7 @@ layout: post
 title: "巧用 Laravel-admin 的 Grid::init () 方法"
 date: 2019-12-10 11:41:14 +0800
 categories: laravel php
+description: "利用 Laravel-admin 的 Grid::init() 回调，在 bootstrap.php 中统一抽离列表排序和后台操作权限控制，避免在每个控制器里重复编写样板代码。"
 ---
 
 在使用 Laravel-admin 的日常开发中，经常需要编写资源排序及后台用户操作权限等问题，在每个 Controller 里写相同的代码显得非常冗余，有没有好的办法把这些代码抽离出来呢？

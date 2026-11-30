@@ -3,6 +3,7 @@ layout: post
 title: "大陆居民身份证、港澳台居民居住证验证工具 Python 版 ：验证、获取基本信息以及生成假数据"
 date: 2018-09-15 23:00:14 +0800
 categories: python open-source
+description: "开源工具 id-validator.py（Python 版）使用说明，支持 15/18 位大陆身份证及港澳台居民居住证校验、地区/生日/生肖等信息解析与合规假数据生成。"
 ---
 
 > 地址：<https://github.com/jxlwqq/id-validator.py>

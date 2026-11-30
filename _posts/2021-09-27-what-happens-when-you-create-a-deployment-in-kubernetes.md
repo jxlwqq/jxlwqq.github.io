@@ -3,6 +3,7 @@ layout: post
 title: "当你创建了一个 Deployment 时，Kubernetes 内部发生了什么？"
 date: 2021-09-27 11:08:00 +0800
 categories: kubernetes
+description: "以创建 Nginx Deployment 为例，串联 kube-apiserver、controller-manager、kube-scheduler 与 kubelet 协作拉起 Pod 的完整内部流程。"
 ---
 
 我们通常使用 kubectl 来管理我们的 Kubernetes 集群。 当我们需要一个 Nginx 服务时，可以使用以下命令来创建：

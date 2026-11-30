@@ -3,6 +3,7 @@ layout: post
 title: "高性能MySQL笔记：第1章 MySQL架构"
 date: 2016-04-26 16:36:00 +0800
 categories: mysql reading-notes
+description: "《高性能 MySQL》第 1 章读书笔记：梳理 MySQL 三层逻辑架构、表锁与行级锁并发控制、事务 ACID 特性，以及 InnoDB 的 MVCC、间隙锁与聚簇索引机制。"
 ---
 
 MySQL 最重要、最与众不同的特性是他的存储引擎架构，这种架构的设计将查询处理（Query Precessing）及其系统任务（Server Task）和数据的存储/提取相分离。

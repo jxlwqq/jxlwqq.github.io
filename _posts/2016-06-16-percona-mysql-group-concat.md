@@ -3,6 +3,7 @@ layout: post
 title: "percona教程：MySQL GROUP_CONCAT的使用"
 date: 2016-06-16 15:17:00 +0800
 categories: mysql sql
+description: "编译 Percona 关于 MySQL GROUP_CONCAT 函数的实战教程，通过工程师、客户与问题工单多表关联案例，演示如何用分组拼接直观展示多对多关系。"
 ---
 
 percona有一篇blog: [The power of MySQL GROUP\_CONCAT](https://www.percona.com/blog/2013/10/22/the-power-of-mysql-group_concat/) 比较详细地介绍了GROUP\_CONCAT函数的用法。简单地翻译了一下。

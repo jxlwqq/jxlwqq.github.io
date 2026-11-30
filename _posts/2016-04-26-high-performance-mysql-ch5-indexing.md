@@ -3,6 +3,7 @@ layout: post
 title: "高性能MySQL笔记 第5章 创建高性能的索引"
 date: 2016-04-26 16:41:00 +0800
 categories: mysql reading-notes
+description: "《高性能 MySQL》第 5 章读书笔记：梳理 B-Tree 索引底层特性、最左前缀与覆盖索引的有效/失效场景，以及合理利用索引减少回表与排序开销的方法。"
 ---
 
 ![](/assets/images/high-performance-mysql-ch5-indexing/img-01.png)

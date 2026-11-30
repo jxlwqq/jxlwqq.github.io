@@ -3,6 +3,7 @@ layout: post
 title: "Laravel-admin 资源精选列表"
 date: 2018-10-12 11:25:05 +0800
 categories: laravel php
+description: "整理 Laravel-admin 生态精选资源清单，收录官方文档、工具/视图/字段/网格/样式类扩展包、常用代码片段与扩展开发教程。"
 ---
 
 > GitHub 地址：[https://github.com/jxlwqq/awesome-laravel-...](https://github.com/jxlwqq/awesome-laravel-admin)  

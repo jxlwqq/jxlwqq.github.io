@@ -3,6 +3,7 @@ layout: post
 title: "为 Memcached 构建基于 Go 的 Operator 示例"
 date: 2021-09-08 17:23:00 +0800
 categories: kubernetes operator go memcached
+description: "基于 Operator SDK 用 Go 从零编写 Memcached Kubernetes Operator，完整演示 API 生成、Reconcile 控制器实现、镜像打包与 OLM 部署清理流程。"
 ---
 
 Operator SDK 中的 Go 编程语言支持可以利用 Operator SDK 中的 Go 编程语言支持，为 Memcached 构  

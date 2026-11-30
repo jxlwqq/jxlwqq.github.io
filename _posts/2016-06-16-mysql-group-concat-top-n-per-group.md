@@ -3,6 +3,7 @@ layout: post
 title: "MySQL GROUP_CONCAT函数使用示例：如何用一个SQL查询出一个班级各个学科第N名是谁？"
 date: 2016-06-16 10:40:00 +0800
 categories: mysql sql
+description: "演示如何组合使用 MySQL 的 GROUP_CONCAT 与 SUBSTRING_INDEX 函数，仅用一条 SQL 查出班级各个学科排名第 N 位的学生记录。"
 ---
 
 如何用一个SQL查询出一个班级各个学科第N名是谁？

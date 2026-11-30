@@ -3,6 +3,7 @@ layout: post
 title: "Kubernetes 部署 PHP-fpm 与 nginx 多容器应用"
 date: 2020-03-24 19:39:48 +0800
 categories: kubernetes php nginx
+description: "演示在 Kubernetes 中采用同一 Pod 部署 PHP-FPM 与 Nginx 多容器应用的完整步骤，涵盖配置挂载、Ingress-nginx 路由及水平自动伸缩测试。"
 ---
 
 ## 实验前提

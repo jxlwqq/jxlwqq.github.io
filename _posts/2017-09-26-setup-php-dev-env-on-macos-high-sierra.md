@@ -3,6 +3,7 @@ layout: post
 title: "在 macOS High Sierra 10.13 搭建 PHP 开发环境"
 date: 2017-09-26 12:43:00 +0800
 categories: macos php
+description: "记录在 macOS High Sierra 10.13 上搭建 MNMP（Nginx + MySQL + PHP 7.2）开发环境的步骤，涵盖 Homebrew、Composer 国内镜像及源码编译 PHP 扩展。"
 ---
 
 2017 年 9 月 26 日，苹果公司正式发布了新一代 [macOS](https://www.apple.com/cn/macos/high-sierra/)，版本为 High Sierra (11.13)。  

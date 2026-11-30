@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 首页
+nav_exclude: true
 ---
 
 <ul class="post-list">
@@ -16,12 +17,16 @@ title: 首页
             {% endif %}
           </div>
         </div>
-        {% assign desc = post.excerpt | strip_html | strip %}
-        {% if desc == "" or desc == nil %}
-          {% assign desc = post.content | remove_first: "* TOC" | remove_first: "{:toc}" | strip_html | strip %}
-        {% endif %}
-        {% if desc != "" and desc != nil %}
-          <div class="post-item-desc">{{ desc | truncate: 110 }}</div>
+        {% if post.description and post.description != "" %}
+          <div class="post-item-desc">{{ post.description }}</div>
+        {% else %}
+          {% assign desc = post.excerpt | strip_html | strip %}
+          {% if desc == "" or desc == nil %}
+            {% assign desc = post.content | remove_first: "* TOC" | remove_first: "{:toc}" | strip_html | strip %}
+          {% endif %}
+          {% if desc != "" and desc != nil %}
+            <div class="post-item-desc">{{ desc | truncate: 110 }}</div>
+          {% endif %}
         {% endif %}
       </a>
     </li>

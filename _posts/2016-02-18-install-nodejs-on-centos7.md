@@ -3,6 +3,7 @@ layout: post
 title: "centos7系统下安装nodejs开发环境"
 date: 2016-02-18 16:19:00 +0800
 categories: centos nodejs linux
+description: "记录在 CentOS 7 上通过源码编译安装 Node.js 的完整步骤，包括安装编译依赖、配置环境变量与 npm 验证，以及初始化 Express Web 框架。"
 ---
 
 **![](/assets/images/install-nodejs-on-centos7/img-01.png)**
