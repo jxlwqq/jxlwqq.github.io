@@ -3,6 +3,7 @@ layout: post
 title:  "从零构建超迷你 ChatGPT：在 DGX Spark 上全流程训练 nanochat"
 date:   2025-12-05 12:00:00 +0800
 categories: ai llm-training dgx-spark nanochat gpt
+pin: true
 description: "记录在单台 NVIDIA DGX Spark 上从零跑通 Karpathy 开源项目 nanochat 的全流程，涵盖环境适配、BPE 分词、预训练、SFT、RL 原理及各阶段实测耗时。"
 ---
 
