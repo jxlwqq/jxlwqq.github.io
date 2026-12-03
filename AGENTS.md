@@ -85,6 +85,7 @@ categories: category1 category2
 - `title`: 必需，文章标题
 - `date`: 必需，发布日期和时区
 - `categories`: 可选，用空格分隔的分类列表
+- `pin`: 可选，设为 `true` 时文章将在首页置顶显示
 
 ### Markdown
 

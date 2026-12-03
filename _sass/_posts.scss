@@ -67,6 +67,11 @@
   list-style: none;
 }
 
+.post-list-pinned {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
 .post-item {
   display: block;
   margin-bottom: 1.5rem;
@@ -90,8 +95,21 @@
   display: block;
 }
 
-.post-item-title {
+.post-item-title-row {
   display: block;
+}
+
+.post-item-pin {
+  display: inline-block;
+  width: .875rem;
+  height: .875rem;
+  margin-right: .35rem;
+  color: var(--text-muted);
+  vertical-align: -0.14em;
+}
+
+.post-item-title {
+  display: inline;
   color: var(--text-strong);
   letter-spacing: -0.01em;
 }
