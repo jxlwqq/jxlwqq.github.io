@@ -197,6 +197,13 @@
   }
 }
 
+// Post comments (Giscus)
+.post-comments {
+  margin-top: var(--spacer-3);
+  padding-top: var(--spacer-2);
+  border-top: 1px solid var(--border-color);
+}
+
 // Related posts (legacy aside, kept for compatibility)
 .related {
   padding-top: var(--spacer-2);

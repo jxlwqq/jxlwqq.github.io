@@ -86,6 +86,7 @@ categories: category1 category2
 - `date`: 必需，发布日期和时区
 - `categories`: 可选，用空格分隔的分类列表
 - `pin`: 可选，设为 `true` 时文章将在首页置顶显示
+- `comments`: 可选，默认开启 Giscus 评论，设为 `false` 时隐藏该文章评论区
 
 ### Markdown
 

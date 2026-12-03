@@ -30,6 +30,20 @@ author:
   name: jxlwqq
   email: jxlwqq@gmail.com
 
+# Giscus 评论配置（基于 GitHub Discussions）
+giscus:
+  repo: jxlwqq/jxlwqq.github.io
+  repo_id: R_kgDOQjLVBQ
+  category: Announcements
+  category_id: DIC_kwDOQjLVBc4DMkba
+  mapping: pathname
+  strict: "0"
+  reactions_enabled: "1"
+  emit_metadata: "0"
+  input_position: top
+  theme: noborder_dark
+  lang: zh-CN
+
 # 排除文件
 exclude:
   - temp_poole
