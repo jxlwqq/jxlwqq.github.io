@@ -1,9 +1,11 @@
 ---
 layout: post
 title: "像编排容器一样编排 Session：企业级 AI Agent 平台核心架构"
-date: 2026-11-27 11:30:00 +0800
+date: 2026-05-16 11:30:00 +0800
 categories: ai agent architecture platform
 pin: true
+redirect_from:
+  - /2026/11/27/enterprise-agent-platform-architecture/
 description: "照着 Kubernetes 编排容器的思路拆解企业级 AI Agent 平台：从控制面、Agent Sandbox、Agentlet 与 ACP 纳管成熟 Runtime，到独立工具网关、长期记忆与 Anthropic Managed Agents 的架构对比。"
 ---
 
