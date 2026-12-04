@@ -9,7 +9,7 @@ description: "以 Session 为最小调度单元的企业级 AI Agent 平台架�
 * TOC
 {:toc}
 
-> 我在[上一篇文章]({% post_url 2026-05-16-enterprise-agent-platform-architecture %})里介绍了现行架构。本文记录了我对企业级 AI Agent 平台整体架构的重新思考。
+> 2026 年 5 月，我在[《像编排容器一样编排 Session：企业级 AI Agent 平台核心架构》]({% post_url 2026-05-16-enterprise-agent-platform-architecture %})一文中介绍了现行架构。本文记录了我对企业级 AI Agent 平台整体架构的重新思考。
 
 在单机环境跑通一个 Coding Agent，核心循环几百行代码就够了。一旦放到企业内部支撑多团队并发使用，真正的工程复杂度全在推理循环之外：几百个长周期会话怎么低延迟隔离调度、主控服务滚动发版后客户端怎么接着看任务进度、公司存量非标接口怎么安全暴露给模型、跨团队异构 Agent 怎么互相调用，以及沙箱访问外网怎么按不同 Agent 做域名级管控。
 
